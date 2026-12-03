@@ -1,6 +1,5 @@
 import ThemeToggle from "./ThemeToggle";
-
-const CV = "https://drive.google.com/file/d/1xwVQhlZtg6Ma_gU062yipxF-UDAi0d35/view?usp=sharing";
+import { SITE } from "../data/site";
 
 export default function Header() {
   return (
@@ -10,7 +9,7 @@ export default function Header() {
         <nav className="nav" aria-label="Sections">
           <a href="#work">Work</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
         </nav>
-        <a className="btn cv-link" href={CV} target="_blank" rel="noopener">Resume</a>
+        <a className="btn cv-link" href={SITE.cv} target="_blank" rel="noopener noreferrer">Resume</a>
         <ThemeToggle />
       </div>
     </header>

@@ -1,9 +1,10 @@
 import chart from '../data/chart.json';
+import { SITE } from '../data/site';
 import LineChart from './LineChart';
 export default function Hero() {
   return (
     <>
-<section className="hero" style={{paddingTop:'56px'}}>
+<section className="hero">
   <div className="wrap hero-grid">
     <div>
       <p className="eyebrow"><span className="dot" aria-hidden="true"></span>SEO Executive and freelancer · Ahmedabad, India</p>
@@ -11,8 +12,8 @@ export default function Hero() {
       <p className="lede">I'm <strong>Mahim Chouhan</strong>. I run technical, on-page and off-page SEO, plus AEO, GEO, AIO, SXO and Google Business Profile work. I write the content for the pages I plan. I also handle social media and have hands-on experience with Meta Ads and Google Ads, so a campaign gets looked at from every channel. I also take freelance SEO and Google Business Profile projects.</p>
       <div className="cta">
         <a className="btn primary" href="#work">See case studies</a>
-        <a className="btn" href="https://www.linkedin.com/in/mahimchouhan/" target="_blank" rel="noopener">LinkedIn</a>
-        <a className="btn" href="https://drive.google.com/file/d/1xwVQhlZtg6Ma_gU062yipxF-UDAi0d35/view?usp=sharing" target="_blank" rel="noopener">Download CV</a>
+        <a className="btn" href={SITE.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a className="btn" href={SITE.cv} target="_blank" rel="noopener noreferrer">Download CV</a>
       </div>
       <ul className="chips" aria-label="Specialities">
         <li>SEO</li><li>AEO</li><li>GEO</li><li>AIO</li><li>SXO</li><li>GMB</li><li>Content writing</li><li>SMM</li><li>Freelance</li><li>Meta Ads</li><li>Google Ads</li><li>UI/UX</li>
