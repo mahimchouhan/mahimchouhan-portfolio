@@ -18,6 +18,7 @@
 - **Repository:** `https://github.com/mahimchouhan/mahimchouhan-portfolio`
 - **Framework:** Next.js 16 (App Router) + React 19 + TypeScript 5.6
 - **Rendering Mode:** Static export (`output: "export"` and `images: { unoptimized: true }` in `next.config.ts`)
+- **Deployment Config:** `vercel.json` (Next.js static `out/` output, security headers, `/img/*` caching) and `.vercelignore`
 - **Structure:**
   - `app/` — App Router entrypoints (`layout.tsx`, `page.tsx`, `globals.css`)
   - `components/` — UI sections (`Hero`, `Totals`, `Case`, `Skills`, `Experience`, `Header`, `Contact`, `LineChart`, `Lightbox`, `ThemeToggle`, `CopyButton`)
