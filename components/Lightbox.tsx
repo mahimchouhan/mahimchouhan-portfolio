@@ -1,7 +1,7 @@
 "use client";
 import { createContext, useCallback, useContext, useEffect, useRef, useState } from "react";
 
-export type LbShot = { file: string; title: string; caption: string };
+export type LbShot = { file: string; title: string; caption: string; w?: number; h?: number };
 const Ctx = createContext<(i: number) => void>(() => {});
 export const useLightbox = () => useContext(Ctx);
 
@@ -37,7 +37,7 @@ export default function LightboxProvider({ shots, children }: { shots: LbShot[];
       >
         <div className="lb-in">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img id="lb-img" src={`/img/${s.file}.webp`} alt={s.title} />
+          <img id="lb-img" src={`/img/${s.file}.webp`} alt={s.title} width={s.w} height={s.h} />
           <p id="lb-cap">{s.title}. {s.caption}</p>
           <div className="lb-bar">
             <button type="button" aria-label="Previous screenshot" onClick={() => go(-1)}>Prev</button>
