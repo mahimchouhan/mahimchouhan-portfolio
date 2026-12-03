@@ -71,18 +71,21 @@ Always branch off `staging` (after syncing `staging` with `origin/staging` and `
      npm run build
      ```
    - Both must pass with zero errors before committing or merging.
-5. **Stage & Commit Cleanly:**
+5. **Stage & Commit Cleanly (Subject + Description Required):**
    - Inspect `git status` and `git diff` to ensure no unintended files or debug code are staged.
-   - Use **Conventional Commits**:
-     - `feat: add case study filter`
-     - `fix: adjust mobile header spacing`
-     - `content: update search console chart data`
-     - `chore: update gitignore rules`
-     - `docs: update AGENT.md workflow`
+   - Every commit **must** include both:
+     1. A **Conventional Commit subject line** (imperative mood, <= 72 chars):
+        - `feat: ...`, `fix: ...`, `content: ...`, `chore: ...`, `docs: ...`, `release: ...`
+     2. A **blank line followed by a clear commit description (body)** explaining *what* changed and *why* (bullet points or concise sentences), so GitHub commit history is easy for anyone to read without opening diffs.
+   - Example:
+     ```bash
+     git commit -m "feat: add Open Graph and sitemap metadata" -m "- Add OG/Twitter cards and Person JSON-LD in app/layout.tsx
+     - Add static app/sitemap.ts and app/robots.ts for search indexing"
+     ```
 6. **Merge into `staging` & Push:**
    ```bash
    git checkout staging
-   git merge --no-ff <type>/<short-description>
+   git merge --no-ff <type>/<short-description> -m "merge: integrate <type>/<short-description> into staging" -m "Summary of the verified changes merged into staging."
    git push -u origin staging
    ```
    - Delete the merged local branch to keep the workspace clean:
@@ -94,7 +97,7 @@ Always branch off `staging` (after syncing `staging` with `origin/staging` and `
      ```bash
      git checkout main
      git pull origin main
-     git merge --no-ff staging -m "release: promote staging to main"
+     git merge --no-ff staging -m "release: promote staging to main" -m "Summary of changes released to production."
      git push origin main
      ```
    - Sync `staging` with `main` afterward (`git checkout staging && git merge --ff-only main && git push origin staging`) or leave `staging` ready for the next branch.
