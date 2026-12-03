@@ -1,0 +1,1136 @@
+[
+ {
+  "id": "vgd-technologies",
+  "name": "VGD Technologies",
+  "tag": "Custom software, mobile app & AI development",
+  "brief": "SEO and content for a custom software, mobile app and AI development company in Ahmedabad, growing its visibility in Dubai, South Africa, East Africa and Europe.",
+  "role": "SEO Executive and content writer",
+  "tools": "Google Search Console, Google Business Profile, Ahrefs, Semrush, Claude, ChatGPT",
+  "work": [
+   "Planned new pages by region and service, based on the keywords worth ranking for",
+   "Wrote the content for those pages",
+   "Built the AI Code Audit and Vibe Coding Fix Services page",
+   "Managed the Google Business Profile for local searches around Science City, Ahmedabad",
+   "Checked rankings, AI Overview mentions and local results in Google"
+  ],
+  "figs": [
+   {
+    "v": "35",
+    "k": "Keywords ranking"
+   },
+   {
+    "v": "511",
+    "k": "Profile interactions, +33%"
+   },
+   {
+    "v": "1,844",
+    "k": "Profile views, +85%"
+   },
+   {
+    "v": "345",
+    "k": "Searches showing the profile, +326%"
+   }
+  ],
+  "figcap": "Google Business Profile, Jul to Nov 2026 against Jul to Nov 2025. Keyword count is from my tracked list.",
+  "freelance": false,
+  "loose": true,
+  "insights": [
+   {
+    "k": "bars",
+    "t": "How people found the profile",
+    "n": "Profile views by surface, Jul to Nov 2026",
+    "i": [
+     [
+      "Search, mobile",
+      859
+     ],
+     [
+      "Search, desktop",
+      494
+     ],
+     [
+      "Maps, mobile",
+      288
+     ]
+    ]
+   },
+   {
+    "k": "bars",
+    "t": "Growth against last year",
+    "n": "Jul to Nov 2026 vs Jul to Nov 2025, in %",
+    "i": [
+     [
+      "Searches showing profile",
+      326
+     ],
+     [
+      "Profile views",
+      85
+     ],
+     [
+      "Interactions",
+      33
+     ]
+    ],
+    "pct": true
+   }
+  ],
+  "keywords": {
+   "title": "35 keywords ranking",
+   "note": "Pages I planned and wrote for these keywords. The screenshots below check a sample in Google.",
+   "groups": [
+    {
+     "name": "Custom software",
+     "items": [
+      "Custom Software Development Company in Dubai, UAE",
+      "Custom Software Development Company in Dubai",
+      "Custom software development services in South Africa",
+      "Custom software development company in South Africa",
+      "Software development services in South Africa",
+      "Custom Software Development Company in East Africa",
+      "Software Development Company in East Africa",
+      "Custom Software Development Company in Europe",
+      "Software Development Company in Europe",
+      "Software Development services in Europe"
+     ]
+    },
+    {
+     "name": "iOS and Android, Dubai",
+     "items": [
+      "Best Custom Android & iOS App Development Company in Dubai",
+      "Best Custom iOS App Development Company in Dubai",
+      "Best iOS App Development Company in Dubai",
+      "Custom iOS App Development Company in Dubai",
+      "iOS App Development Company in Dubai"
+     ]
+    },
+    {
+     "name": "Mobile apps, East Africa",
+     "items": [
+      "Mobile App Development Company in East Africa",
+      "Mobile App Development Services in East Africa",
+      "Custom Mobile App Development Company in East Africa",
+      "Best Mobile App Development Company in East Africa",
+      "iOS App Development Company in East Africa",
+      "Android App Development Company in East Africa"
+     ]
+    },
+    {
+     "name": "Mobile apps, South Africa",
+     "items": [
+      "Best Mobile App Development Company in South Africa",
+      "Mobile App Development Company in South Africa",
+      "Mobile App Development Services in South Africa",
+      "Best Mobile App Development Services in South Africa",
+      "Custom Mobile App Development Services in South Africa",
+      "Android App Development Services in South Africa",
+      "iOS App Development Services in South Africa"
+     ]
+    },
+    {
+     "name": "Mobile apps, Europe",
+     "items": [
+      "Mobile App Development Company in Europe",
+      "Mobile App Development Services in Europe",
+      "Android App Development Company in Europe"
+     ]
+    },
+    {
+     "name": "AI and chatbots",
+     "items": [
+      "Conversational AI Solutions & Chatbots"
+     ]
+    },
+    {
+     "name": "AI code audit",
+     "items": [
+      "AI Code Audit & Vibe Coding Fix Services",
+      "Code Audit & Vibe Coding Fix Services",
+      "AI vibe coding and code auditing"
+     ]
+    }
+   ]
+  },
+  "shots": [
+   {
+    "type": "group",
+    "title": "Google Business Profile",
+    "desc": "Performance, Jul to Nov 2026 against the same months of 2025.",
+    "extra": false
+   },
+   {
+    "type": "shot",
+    "file": "vgd-gbp",
+    "title": "Google Business Profile",
+    "caption": "511 interactions, 1,844 profile views and 345 searches that showed the profile.",
+    "cls": [
+     "wide"
+    ],
+    "extra": false,
+    "w": 1600,
+    "h": 1183
+   },
+   {
+    "type": "group",
+    "title": "AI Overview and organic results",
+    "desc": "Checked in Google for the keywords above.",
+    "extra": true
+   },
+   {
+    "type": "shot",
+    "file": "vgd-eu-sw",
+    "title": "Software development in Europe",
+    "caption": "VGD Technologies appears in the AI Overview for a Europe software development search.",
+    "cls": [
+     "wide"
+    ],
+    "extra": true,
+    "w": 1433,
+    "h": 1318
+   },
+   {
+    "type": "shot",
+    "file": "vgd-dubai-ios",
+    "title": "iOS app development, Dubai",
+    "caption": "Named in the AI Overview and sources, with the VGD page as the first organic result.",
+    "cls": [],
+    "extra": true,
+    "w": 1100,
+    "h": 1327
+   },
+   {
+    "type": "shot",
+    "file": "vgd-ea-mobile",
+    "title": "Mobile apps, East Africa",
+    "caption": "VGD page is the first organic result on this search.",
+    "cls": [],
+    "extra": true,
+    "w": 1098,
+    "h": 1331
+   },
+   {
+    "type": "shot",
+    "file": "vgd-sa-ios",
+    "title": "iOS apps, South Africa",
+    "caption": "VGD page is the first organic result on this search.",
+    "cls": [],
+    "extra": true,
+    "w": 990,
+    "h": 1317
+   },
+   {
+    "type": "shot",
+    "file": "vgd-eu-android",
+    "title": "Android apps, Europe",
+    "caption": "Named in the AI Overview, with the VGD page on the first screen.",
+    "cls": [],
+    "extra": true,
+    "w": 1096,
+    "h": 1313
+   },
+   {
+    "type": "shot",
+    "file": "vgd-sa-custom",
+    "title": "Custom software, South Africa",
+    "caption": "VGD page is the first organic result on this search.",
+    "cls": [],
+    "extra": true,
+    "w": 1433,
+    "h": 1322
+   },
+   {
+    "type": "shot",
+    "file": "vgd-codeaudit",
+    "title": "AI code audit",
+    "caption": "VGD page is the first organic result for the code audit search.",
+    "cls": [],
+    "extra": true,
+    "w": 1433,
+    "h": 1328
+   },
+   {
+    "type": "shot",
+    "file": "vgd-ai-chatbots",
+    "title": "Conversational AI solutions & chatbots",
+    "caption": "Named in the AI Overview, with the VGD page as the first organic result.",
+    "cls": [
+     "fill"
+    ],
+    "extra": true,
+    "w": 1150,
+    "h": 1282
+   },
+   {
+    "type": "group",
+    "title": "Local results in Science City, Ahmedabad",
+    "desc": "Searches run near Science City.",
+    "extra": true
+   },
+   {
+    "type": "shot",
+    "file": "vgd-local-ai",
+    "title": "AI development",
+    "caption": "VGD Technologies is the first local result.",
+    "cls": [],
+    "extra": true,
+    "w": 1600,
+    "h": 822
+   },
+   {
+    "type": "shot",
+    "file": "vgd-local-llm",
+    "title": "LLM development",
+    "caption": "VGD Technologies is the first local result.",
+    "cls": [],
+    "extra": true,
+    "w": 1600,
+    "h": 810
+   },
+   {
+    "type": "shot",
+    "file": "vgd-local-custom",
+    "title": "Custom software development",
+    "caption": "VGD Technologies is the first local result.",
+    "cls": [],
+    "extra": true,
+    "w": 1600,
+    "h": 801
+   },
+   {
+    "type": "shot",
+    "file": "vgd-local-ios",
+    "title": "iOS app development",
+    "caption": "Among the top local results.",
+    "cls": [],
+    "extra": true,
+    "w": 1600,
+    "h": 832
+   },
+   {
+    "type": "shot",
+    "file": "vgd-local-android",
+    "title": "Android app development",
+    "caption": "Among the top local results.",
+    "cls": [
+     "fill"
+    ],
+    "extra": true,
+    "w": 1600,
+    "h": 829
+   }
+  ],
+  "hiddenCount": 13
+ },
+ {
+  "id": "synzeal",
+  "name": "SynZeal",
+  "tag": "Life sciences & research chemicals",
+  "brief": "SEO for a global supplier of life sciences and research chemicals, with a site that runs to hundreds of thousands of URLs.",
+  "role": "SEO Executive",
+  "tools": "Google Search Console, GA4, Ahrefs, Semrush, Screaming Frog, Schema Validator, JSON-LD Generator, Claude, ChatGPT",
+  "work": [
+   "Keyword research and technical SEO audits",
+   "On-page and content optimization, internal linking",
+   "Schema implementation and backlink analysis",
+   "Crawl, indexing and search-visibility fixes",
+   "Content strategy for high-intent commercial and informational keywords"
+  ],
+  "figs": [
+   {
+    "v": "153K",
+    "k": "Search clicks"
+   },
+   {
+    "v": "2.86M",
+    "k": "Impressions"
+   },
+   {
+    "v": "5.4%",
+    "k": "Average CTR"
+   },
+   {
+    "v": "77%",
+    "k": "Clicks from India"
+   }
+  ],
+  "figcap": "Google Search Console, Aug 30 to Nov 29, 2026. Country share from the Search Console export.",
+  "freelance": false,
+  "loose": false,
+  "insights": [
+   {
+    "k": "bars",
+    "t": "Clicks by country",
+    "n": "Search Console export, Aug 30 to Nov 29, 2026",
+    "i": [
+     [
+      "India",
+      117749
+     ],
+     [
+      "Brazil",
+      3760
+     ],
+     [
+      "South Korea",
+      3721
+     ],
+     [
+      "United States",
+      2709
+     ],
+     [
+      "Russia",
+      1858
+     ],
+     [
+      "Turkey",
+      1560
+     ]
+    ]
+   },
+   {
+    "k": "bars",
+    "t": "Clicks by device",
+    "n": "Same period",
+    "i": [
+     [
+      "Desktop",
+      135418
+     ],
+     [
+      "Mobile",
+      17638
+     ],
+     [
+      "Tablet",
+      113
+     ]
+    ]
+   }
+  ],
+  "keywords": null,
+  "shots": [
+   {
+    "type": "shot",
+    "file": "syn-gsc",
+    "title": "Search performance",
+    "caption": "Total clicks 153K and 2.86M impressions over 3 months. Top query \"synzeal\" at position 1.3.",
+    "cls": [],
+    "extra": false,
+    "w": 1600,
+    "h": 765
+   },
+   {
+    "type": "shot",
+    "file": "syn-genai",
+    "title": "Generative AI features report",
+    "caption": "16K clicks and 535K impressions from Google generative AI features in the same window.",
+    "cls": [],
+    "extra": true,
+    "w": 1600,
+    "h": 811
+   },
+   {
+    "type": "shot",
+    "file": "syn-ga4",
+    "title": "GA4 reports snapshot",
+    "caption": "Sep 1 to Nov 30, 2026. Organic Search 182K sessions; AI Assistant channel 1.9K sessions.",
+    "cls": [],
+    "extra": false,
+    "w": 1600,
+    "h": 807
+   },
+   {
+    "type": "shot",
+    "file": "syn-leads",
+    "title": "GA4 lead generation overview",
+    "caption": "Acquisition by channel, audience, city and manual source, including chatgpt.com and Bing referrals.",
+    "cls": [],
+    "extra": true,
+    "w": 1600,
+    "h": 615
+   },
+   {
+    "type": "shot",
+    "file": "syn-index",
+    "title": "Page indexing",
+    "caption": "Indexing report for the property, 131K indexed pages.",
+    "cls": [
+     "fill"
+    ],
+    "extra": true,
+    "w": 1600,
+    "h": 807
+   }
+  ],
+  "hiddenCount": 3
+ },
+ {
+  "id": "krrish-creation",
+  "name": "Krrish Creation",
+  "tag": "Exhibition stall design & fabrication",
+  "brief": "A freelance project for one client in Ahmedabad: two Google Business Profiles and one website for an exhibition stall design and fabrication company that also builds stands abroad. The aim was local visibility in Ahmedabad and search traffic for exhibition, city and country pages.",
+  "role": "Freelance SEO and Google Business Profile specialist",
+  "tools": "Google Business Profile, Google Search Console, GA4",
+  "work": [
+   "Optimized and managed two Google Business Profiles for the same client (Krrish Creation and Exhibition Stall Designer)",
+   "Local SEO for Ahmedabad searches such as \"exhibition stall design\" and \"exhibition stand builders near me\"",
+   "Website SEO for service, city, country and exhibition event pages",
+   "Blog content around exhibitions and stall design guides",
+   "Search Console and GA4 setup and reporting, including lead-form events",
+   "Tracking visibility in Google AI Overview and referrals from AI assistants"
+  ],
+  "figs": [
+   {
+    "v": "5,754",
+    "k": "Profile views, profile 1"
+   },
+   {
+    "v": "490",
+    "k": "Interactions, profile 1"
+   },
+   {
+    "v": "812",
+    "k": "Profile views, profile 2 (+256%)"
+   },
+   {
+    "v": "217",
+    "k": "Interactions, profile 2 (+48%)"
+   },
+   {
+    "v": "1.69K",
+    "k": "Website clicks, 6 months"
+   },
+   {
+    "v": "391",
+    "k": "Clicks from Google AI features"
+   }
+  ],
+  "figcap": "Profile 1: Jul to Nov 2026. Profile 2 views and interactions: Aug to Nov 2026 against the same months of 2025. Website: Search Console, May 30 to Nov 29, 2026.",
+  "freelance": true,
+  "loose": true,
+  "insights": [
+   {
+    "k": "cols",
+    "t": "Website clicks per month",
+    "n": "Search Console, Jun to Nov 2026",
+    "i": [
+     [
+      "Jun",
+      33
+     ],
+     [
+      "Jul",
+      322
+     ],
+     [
+      "Aug",
+      440
+     ],
+     [
+      "Sep",
+      285
+     ],
+     [
+      "Oct",
+      278
+     ],
+     [
+      "Nov",
+      336
+     ]
+    ]
+   },
+   {
+    "k": "bars",
+    "t": "How people found profile 1",
+    "n": "Profile views by surface, Jul to Nov 2026",
+    "i": [
+     [
+      "Search, mobile",
+      2829
+     ],
+     [
+      "Search, desktop",
+      2343
+     ],
+     [
+      "Maps, mobile",
+      441
+     ],
+     [
+      "Maps, desktop",
+      141
+     ]
+    ]
+   },
+   {
+    "k": "bars",
+    "t": "Top searches for profile 1",
+    "n": "Searches that showed the profile",
+    "i": [
+     [
+      "exhibition stall design",
+      362
+     ],
+     [
+      "stall design",
+      259
+     ],
+     [
+      "stall design for exhibition",
+      147
+     ],
+     [
+      "exhibition stall",
+      145
+     ],
+     [
+      "exhibition stall designer in ahmedabad",
+      99
+     ]
+    ]
+   }
+  ],
+  "keywords": null,
+  "shots": [
+   {
+    "type": "group",
+    "title": "Profile 1 · Krrish Creation",
+    "desc": "Google Business Profile performance, Jul to Nov 2026.",
+    "extra": false
+   },
+   {
+    "type": "shot",
+    "file": "kc-gbp1",
+    "title": "Profile 1 · Krrish Creation",
+    "caption": "490 interactions, 5,754 profile views and 1,485 searches that showed the profile. Mobile search brought 49% of views.",
+    "cls": [
+     "full"
+    ],
+    "extra": false,
+    "w": 1600,
+    "h": 1192
+   },
+   {
+    "type": "shot",
+    "file": "kc-gbp1-searches",
+    "title": "Search terms",
+    "caption": "\"exhibition stall design\" led with 362 searches, then \"stall design\" (259) and \"stall design for exhibition\" (147). Click to see the full list.",
+    "cls": [
+     "span2",
+     "crop"
+    ],
+    "extra": true,
+    "w": 517,
+    "h": 1178
+   },
+   {
+    "type": "shot",
+    "file": "kc-gbp1-calls",
+    "title": "Calls",
+    "caption": "85 calls made from the profile.",
+    "cls": [],
+    "extra": true,
+    "w": 1600,
+    "h": 795
+   },
+   {
+    "type": "shot",
+    "file": "kc-gbp1-chat",
+    "title": "Chat clicks",
+    "caption": "28 chat clicks from the profile.",
+    "cls": [],
+    "extra": true,
+    "w": 1600,
+    "h": 778
+   },
+   {
+    "type": "group",
+    "title": "Profile 2 · Exhibition Stall Designer",
+    "desc": "Compared with the same period of 2025.",
+    "extra": false
+   },
+   {
+    "type": "shot",
+    "file": "kc-gbp2",
+    "title": "Profile 2 · Exhibition Stall Designer",
+    "caption": "Aug to Nov 2026: 217 interactions (+47.6%) and 812 profile views (+256.1%).",
+    "cls": [
+     "full"
+    ],
+    "extra": false,
+    "w": 1600,
+    "h": 1158
+   },
+   {
+    "type": "shot",
+    "file": "kc-gbp2-calls",
+    "title": "Calls",
+    "caption": "26 calls in Jul to Nov 2026, up 2,500% on Jul to Nov 2025.",
+    "cls": [
+     "wide"
+    ],
+    "extra": true,
+    "w": 1600,
+    "h": 512
+   },
+   {
+    "type": "group",
+    "title": "Website · Search Console and GA4",
+    "desc": "krrishcreation.com",
+    "extra": false
+   },
+   {
+    "type": "shot",
+    "file": "kc-gsc",
+    "title": "Website, Search Console",
+    "caption": "1.69K clicks and 235K impressions in 6 months. Clicks went from 33 in June to 322 in July.",
+    "cls": [],
+    "extra": false,
+    "w": 1600,
+    "h": 799
+   },
+   {
+    "type": "shot",
+    "file": "kc-genai",
+    "title": "Generative AI features",
+    "caption": "391 clicks and 22.9K impressions from Google generative AI features.",
+    "cls": [],
+    "extra": true,
+    "w": 1600,
+    "h": 803
+   },
+   {
+    "type": "shot",
+    "file": "kc-insights",
+    "title": "Search Console insights",
+    "caption": "Last 3 months: 919 clicks (+19%) and 138K impressions (+42%). Home page clicks up 132%.",
+    "cls": [],
+    "extra": true,
+    "w": 1600,
+    "h": 760
+   },
+   {
+    "type": "shot",
+    "file": "kc-ga4",
+    "title": "Website, GA4",
+    "caption": "Jul 1 to Nov 30, 2026. 2.8K active users. Organic Search leads with 2,041 sessions; AI Assistant adds 152.",
+    "cls": [],
+    "extra": false,
+    "w": 1600,
+    "h": 586
+   },
+   {
+    "type": "shot",
+    "file": "kc-ga4-leads",
+    "title": "GA4 lead generation overview",
+    "caption": "Sessions by source include chatgpt.com (122), claude.ai (20) and gemini.google.com (10).",
+    "cls": [],
+    "extra": true,
+    "w": 1600,
+    "h": 773
+   },
+   {
+    "type": "group",
+    "title": "Keyword rankings · Local results and AI Overview",
+    "desc": "Searches run in an incognito window from Ahmedabad.",
+    "extra": true
+   },
+   {
+    "type": "shot",
+    "file": "kc-ai-overview",
+    "title": "\"Exhibition stand builders near me\"",
+    "caption": "Krrish Creation is #1 and Exhibition Stall Designer is #2 in the Places results. Google's AI Overview names both businesses.",
+    "cls": [
+     "wide"
+    ],
+    "extra": true,
+    "w": 1184,
+    "h": 1056
+   },
+   {
+    "type": "shot",
+    "file": "kc-local-1",
+    "title": "Profile 1 in local results",
+    "caption": "Search \"exhibition stall design\". Krrish Creation is listed 2nd with a 5.0 rating from 14 reviews.",
+    "cls": [],
+    "extra": true,
+    "w": 1600,
+    "h": 801
+   },
+   {
+    "type": "shot",
+    "file": "kc-local-2",
+    "title": "Profile 2 in local results",
+    "caption": "Same search. Exhibition Stall Designer is listed 1st with a 4.8 rating from 4 reviews.",
+    "cls": [],
+    "extra": true,
+    "w": 1600,
+    "h": 817
+   },
+   {
+    "type": "group",
+    "title": "Keyword rankings · Searches for other countries",
+    "desc": "Krrish Creation shows up in Google for exhibition stand searches outside India.",
+    "extra": true
+   },
+   {
+    "type": "shot",
+    "file": "kc-australia",
+    "title": "Australia",
+    "caption": "Search \"best exhibition stand builder in australia\". Named in the AI Overview, and the Krrish page is the first organic result.",
+    "cls": [],
+    "extra": true,
+    "w": 961,
+    "h": 1281
+   },
+   {
+    "type": "shot",
+    "file": "kc-angola",
+    "title": "Angola",
+    "caption": "Search \"Exhibition Stand Builder in Angola\". Named in the AI Overview and its sources, with the Krrish page in the organic results.",
+    "cls": [],
+    "extra": true,
+    "w": 931,
+    "h": 1280
+   },
+   {
+    "type": "shot",
+    "file": "kc-egypt-builder",
+    "title": "Egypt, stand builder",
+    "caption": "Search \"exhibition stand builder in egypt\". Named in the AI Overview and its sources.",
+    "cls": [],
+    "extra": true,
+    "w": 1036,
+    "h": 1045
+   },
+   {
+    "type": "shot",
+    "file": "kc-egypt-stall",
+    "title": "Egypt, stall design",
+    "caption": "Search \"exhibition stall design in egypt\". Named in the AI Overview, with the Krrish page in the organic results.",
+    "cls": [],
+    "extra": true,
+    "w": 1042,
+    "h": 1319
+   },
+   {
+    "type": "shot",
+    "file": "kc-indonesia",
+    "title": "Indonesia",
+    "caption": "Search \"exhibition stall design in Indonesia\". Named in the AI Overview and its sources.",
+    "cls": [],
+    "extra": true,
+    "w": 944,
+    "h": 949
+   },
+   {
+    "type": "shot",
+    "file": "kc-hk",
+    "title": "Hong Kong",
+    "caption": "Search \"exhibition stall design in hong kong\". The Krrish page is in the organic results and the brand shows in the images row.",
+    "cls": [],
+    "extra": true,
+    "w": 1040,
+    "h": 1300
+   }
+  ],
+  "hiddenCount": 16
+ },
+ {
+  "id": "brands-live",
+  "name": "Brands.live",
+  "tag": "Digital branding & online reputation",
+  "brief": "Digital branding and online reputation platform that works to improve brand visibility and search presence across many industries.",
+  "role": "SEO Executive",
+  "tools": "Google Search Console, GA4, Ahrefs, Semrush, Screaming Frog, Schema Validator, Claude, ChatGPT",
+  "work": [
+   "Keyword research and competitor analysis",
+   "Technical SEO audits and on-page optimization",
+   "Content optimization and internal linking",
+   "Schema implementation",
+   "AI SEO: AEO and GEO",
+   "Indexing and crawlability improvements"
+  ],
+  "figs": [
+   {
+    "v": "119K",
+    "k": "Search clicks"
+   },
+   {
+    "v": "9.39M",
+    "k": "Impressions"
+   },
+   {
+    "v": "508K",
+    "k": "Pages indexed"
+   },
+   {
+    "v": "253K",
+    "k": "Active users (GA4)"
+   }
+  ],
+  "figcap": "Google Search Console, mid-March to mid-June 2026. GA4 active users for Mar 19 to Jun 16, 2026.",
+  "freelance": false,
+  "loose": false,
+  "insights": [
+   {
+    "k": "bars",
+    "t": "Sessions by channel",
+    "n": "GA4, Mar 19 to Jun 16, 2026",
+    "i": [
+     [
+      "Organic Search",
+      189000
+     ],
+     [
+      "Direct",
+      166000
+     ],
+     [
+      "Unassigned",
+      7100
+     ],
+     [
+      "Referral",
+      4800
+     ],
+     [
+      "Organic Social",
+      2700
+     ],
+     [
+      "Paid Social",
+      1100
+     ]
+    ]
+   },
+   {
+    "k": "bars",
+    "t": "Active users by country",
+    "n": "GA4, same period",
+    "i": [
+     [
+      "India",
+      191000
+     ],
+     [
+      "United States",
+      27000
+     ],
+     [
+      "Japan",
+      6600
+     ],
+     [
+      "Singapore",
+      3100
+     ],
+     [
+      "Vietnam",
+      2800
+     ],
+     [
+      "Hong Kong",
+      2300
+     ]
+    ]
+   }
+  ],
+  "keywords": null,
+  "shots": [
+   {
+    "type": "shot",
+    "file": "brands-gsc",
+    "title": "Search performance",
+    "caption": "119K clicks and 9.39M impressions in 3 months, average position 6.1.",
+    "cls": [
+     "wide"
+    ],
+    "extra": false,
+    "w": 1600,
+    "h": 759
+   },
+   {
+    "type": "shot",
+    "file": "brands-index",
+    "title": "Page indexing",
+    "caption": "508K indexed pages, tracked and cleaned up over the quarter.",
+    "cls": [],
+    "extra": false,
+    "w": 1600,
+    "h": 470
+   },
+   {
+    "type": "shot",
+    "file": "brands-ga4",
+    "title": "GA4 reports snapshot",
+    "caption": "253K active users. Organic Search is the largest acquisition channel at 189K sessions; India leads with 191K users.",
+    "cls": [
+     "fill"
+    ],
+    "extra": false,
+    "w": 1600,
+    "h": 764
+   }
+  ],
+  "hiddenCount": 0
+ },
+ {
+  "id": "2x-nutrition",
+  "name": "2X Nutrition",
+  "tag": "Nutrition brand",
+  "brief": "SEO and AI-search visibility for a nutrition brand, tracked in Search Console and in an AI visibility report.",
+  "role": "SEO Executive",
+  "tools": "Google Search Console, Semrush AI Visibility",
+  "work": [
+   "Search Console performance tracking",
+   "AI visibility tracking across ChatGPT and Google AI Mode",
+   "Brand and non-brand query monitoring"
+  ],
+  "figs": [
+   {
+    "v": "23.8K",
+    "k": "Search clicks"
+   },
+   {
+    "v": "412K",
+    "k": "Impressions"
+   },
+   {
+    "v": "5.8%",
+    "k": "Average CTR"
+   },
+   {
+    "v": "35/100",
+    "k": "AI visibility score"
+   }
+  ],
+  "figcap": "Google Search Console, mid-October 2025 to mid-January 2026. AI visibility from a Semrush report for India, Sep to Oct 2025.",
+  "freelance": false,
+  "loose": false,
+  "insights": [],
+  "keywords": null,
+  "shots": [
+   {
+    "type": "shot",
+    "file": "2x-gsc",
+    "title": "Search performance",
+    "caption": "23.8K clicks and 412K impressions in 3 months. The brand query leads with 14.2K clicks.",
+    "cls": [
+     "wide"
+    ],
+    "extra": false,
+    "w": 1358,
+    "h": 820
+   },
+   {
+    "type": "shot",
+    "file": "2x-ai",
+    "title": "AI visibility",
+    "caption": "Medium visibility score of 35/100, 14 mentions and 60 cited pages, with ChatGPT and AI Mode showing up.",
+    "cls": [],
+    "extra": false,
+    "w": 791,
+    "h": 465
+   }
+  ],
+  "hiddenCount": 0
+ },
+ {
+  "id": "raj-gharana",
+  "name": "Raj Gharana Metals",
+  "tag": "Metalware eCommerce",
+  "brief": "SEO for a metalware eCommerce store selling kansa, bronze, copper and tableware.",
+  "role": "SEO Executive",
+  "tools": "Google Search Console",
+  "work": [
+   "On-page SEO for collections and product pages",
+   "Search Console analysis",
+   "CTR improvement strategy",
+   "SEO content and blog writing",
+   "AI ranking strategy"
+  ],
+  "figs": [
+   {
+    "v": "8.38K",
+    "k": "Search clicks"
+   },
+   {
+    "v": "697K",
+    "k": "Impressions"
+   },
+   {
+    "v": "6.3",
+    "k": "Average position"
+   },
+   {
+    "v": "10.4K",
+    "k": "Clicks to the home page"
+   }
+  ],
+  "figcap": "Google Search Console, Oct 2025 to Jan 2026 (3 months). Home page clicks come from the pages table on a longer date range.",
+  "freelance": false,
+  "loose": false,
+  "insights": [
+   {
+    "k": "bars",
+    "t": "Top pages by clicks",
+    "n": "Pages report. This table covers a longer date range than the 3-month totals.",
+    "i": [
+     [
+      "Home page",
+      10417
+     ],
+     [
+      "/tableware-dinnerware",
+      3056
+     ],
+     [
+      "/kansa-bronze-utensils",
+      1960
+     ],
+     [
+      "/tableware-drinkware",
+      1911
+     ],
+     [
+      "/automatic-aarti-machine",
+      1703
+     ],
+     [
+      "/kansa-bronze",
+      1699
+     ]
+    ]
+   }
+  ],
+  "keywords": null,
+  "shots": [
+   {
+    "type": "shot",
+    "file": "raj-gsc",
+    "title": "Search performance",
+    "caption": "8.38K clicks and 697K impressions in 3 months at average position 6.3.",
+    "cls": [
+     "wide"
+    ],
+    "extra": false,
+    "w": 1231,
+    "h": 817
+   },
+   {
+    "type": "shot",
+    "file": "raj-pages",
+    "title": "Top pages",
+    "caption": "Home, tableware, kansa and aarti machine pages lead on clicks and impressions.",
+    "cls": [],
+    "extra": false,
+    "w": 1506,
+    "h": 661
+   }
+  ],
+  "hiddenCount": 0
+ }
+]
