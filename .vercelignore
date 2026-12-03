@@ -1,0 +1,8 @@
+.DS_Store
+.next
+out
+node_modules
+*.tsbuildinfo
+AGENT.md
+AUDIT.md
+README.md
