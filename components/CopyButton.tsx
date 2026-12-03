@@ -1,12 +1,18 @@
 "use client";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 export default function CopyButton({ target }: { target: string }) {
   const [label, setLabel] = useState("Copy");
+  const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  useEffect(() => () => { if (timer.current) clearTimeout(timer.current); }, []);
+
   const flash = (text: string) => {
+    if (timer.current) clearTimeout(timer.current);
     setLabel(text);
-    setTimeout(() => setLabel("Copy"), 1500);
+    timer.current = setTimeout(() => setLabel("Copy"), 1500);
   };
+
   const onClick = async () => {
     const el = document.getElementById(target);
     if (!el) return;
@@ -22,6 +28,7 @@ export default function CopyButton({ target }: { target: string }) {
       flash("Selected");
     }
   };
+
   return (
     <button className="c-btn" type="button" onClick={onClick}>
       {label}

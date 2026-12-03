@@ -16,7 +16,7 @@ export default function Home() {
   const all: LbShot[] = [];
   const offsets = projects.map((p) => {
     const start = all.length;
-    p.shots.forEach((s) => s.type === "shot" && all.push({ file: s.file, title: s.title, caption: s.caption }));
+    p.shots.forEach((s) => s.type === "shot" && all.push({ file: s.file, title: s.title, caption: s.caption, w: s.w, h: s.h }));
     return start;
   });
 

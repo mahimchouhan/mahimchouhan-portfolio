@@ -89,14 +89,15 @@ Always branch off `staging` (after syncing `staging` with `origin/staging` and `
      git branch -d <type>/<short-description>
      ```
 7. **Promote `staging` -> `main` (Production Release):**
-   - Only promote to `main` when the update is verified on `staging` and the owner is ready to publish:
+   - Only promote to `main` after `npx tsc --noEmit` and `npm run build` pass on `staging` (and either the owner asks to release or approves the `staging` update):
      ```bash
      git checkout main
      git pull origin main
      git merge --no-ff staging -m "release: promote staging to main"
      git push origin main
      ```
-   - Keep `staging` synced with `main` afterward.
+   - Sync `staging` with `main` afterward (`git checkout staging && git merge --ff-only main && git push origin staging`) or leave `staging` ready for the next branch.
+   - **Vercel Auto-Deploy:** Pushing to `staging` updates the Vercel Preview deployment; pushing to `main` updates the live Vercel Production site (`mahimchouhan-portfolio.vercel.app`).
 
 ---
 
